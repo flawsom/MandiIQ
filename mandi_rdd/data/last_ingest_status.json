@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-03T05:25:32.809590Z",
+  "last_run_utc": "2026-12-04T06:12:51.718741Z",
   "outcome": "degraded",
   "status": "degraded",
   "scope": "light",
@@ -11,7 +11,7 @@
     "rdd_analysis"
   ],
   "new_price_rows": 0,
-  "duration_s": 87.1,
+  "duration_s": 107.9,
   "error": "price source unavailable: <urlopen error timed out>",
   "price_source": null,
   "data_max_date": null,
@@ -21,7 +21,7 @@
     "rebuilt": false,
     "duplicates": 0,
     "fault_flagged": false,
-    "checked_at": "2026-12-03T05:25:32.809581Z"
+    "checked_at": "2026-12-04T06:12:51.718734Z"
   },
   "ceda": {
     "status": "skipped"
