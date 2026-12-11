@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-10T21:10:19.449903Z",
+  "last_run_utc": "2026-12-11T22:13:52.370335Z",
   "outcome": "degraded",
   "status": "degraded",
   "scope": "light",
@@ -11,8 +11,8 @@
     "rdd_analysis"
   ],
   "new_price_rows": 0,
-  "duration_s": 108.7,
-  "error": "price source unavailable: <urlopen error timed out>",
+  "duration_s": 26.1,
+  "error": "price source unavailable: <urlopen error [Errno 111] Connection refused>",
   "price_source": null,
   "data_max_date": null,
   "days_behind": null,
@@ -21,7 +21,7 @@
     "rebuilt": false,
     "duplicates": 0,
     "fault_flagged": false,
-    "checked_at": "2026-12-10T21:10:19.449897Z"
+    "checked_at": "2026-12-11T22:13:52.370330Z"
   },
   "ceda": {
     "status": "skipped"
