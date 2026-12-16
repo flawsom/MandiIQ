@@ -1,7 +1,7 @@
 {
-  "last_run_utc": "2026-12-16T01:26:52.904293Z",
-  "outcome": "degraded",
-  "status": "degraded",
+  "last_run_utc": "2026-12-16T16:14:38.897697Z",
+  "outcome": "success",
+  "status": "ok",
   "scope": "light",
   "steps_skipped": [
     "classifier_training",
@@ -10,10 +10,10 @@
     "nightly_narratives",
     "rdd_analysis"
   ],
-  "new_price_rows": 0,
-  "duration_s": 26.9,
-  "error": "price source unavailable: <urlopen error [Errno 111] Connection refused>",
-  "price_source": null,
+  "new_price_rows": 16351,
+  "duration_s": 149.0,
+  "error": null,
+  "price_source": "mandi prices via api.data.gov.in",
   "data_max_date": null,
   "days_behind": null,
   "n_future_dates": 0,
@@ -21,9 +21,7 @@
     "rebuilt": false,
     "duplicates": 0,
     "fault_flagged": false,
-    "checked_at": "2026-12-16T01:26:52.904288Z"
+    "checked_at": "2026-12-16T16:14:38.897692Z"
   },
-  "ceda": {
-    "status": "skipped"
-  }
+  "ceda": null
 }
