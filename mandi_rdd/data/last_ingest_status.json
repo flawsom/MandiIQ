@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-17T11:52:22.672242Z",
+  "last_run_utc": "2026-12-18T11:32:41.039355Z",
   "outcome": "success",
   "status": "ok",
   "scope": "light",
@@ -10,8 +10,8 @@
     "nightly_narratives",
     "rdd_analysis"
   ],
-  "new_price_rows": 15554,
-  "duration_s": 121.4,
+  "new_price_rows": 13808,
+  "duration_s": 135.7,
   "error": null,
   "price_source": "mandi prices via api.data.gov.in",
   "data_max_date": null,
@@ -21,7 +21,7 @@
     "rebuilt": false,
     "duplicates": 0,
     "fault_flagged": false,
-    "checked_at": "2026-12-17T11:52:22.672235Z"
+    "checked_at": "2026-12-18T11:32:41.039350Z"
   },
   "ceda": null
 }
