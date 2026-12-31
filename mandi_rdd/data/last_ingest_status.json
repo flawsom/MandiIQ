@@ -1,7 +1,7 @@
 {
-  "last_run_utc": "2026-12-30T13:04:30.617576Z",
-  "outcome": "degraded",
-  "status": "degraded",
+  "last_run_utc": "2026-12-31T13:22:50.760263Z",
+  "outcome": "success",
+  "status": "ok",
   "scope": "light",
   "steps_skipped": [
     "classifier_training",
@@ -10,9 +10,9 @@
     "nightly_narratives",
     "rdd_analysis"
   ],
-  "new_price_rows": 12924,
-  "duration_s": 236.2,
-  "error": "price source unavailable: <urlopen error timed out>",
+  "new_price_rows": 15862,
+  "duration_s": 115.0,
+  "error": null,
   "price_source": "mandi prices via api.data.gov.in",
   "data_max_date": null,
   "days_behind": null,
@@ -21,7 +21,7 @@
     "rebuilt": false,
     "duplicates": 0,
     "fault_flagged": false,
-    "checked_at": "2026-12-30T13:04:30.617569Z"
+    "checked_at": "2026-12-31T13:22:50.760259Z"
   },
   "ceda": null
 }
